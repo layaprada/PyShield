@@ -1,0 +1,12 @@
+# Ignore system files
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore sensitive logs
+logs/firewall_logs.json
+
+# Ignore IDE settings
+.vscode/
