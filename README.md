@@ -20,7 +20,7 @@ PyShield is a lightweight Python-based firewall and network monitoring system th
 
 ## How it Works
 
-1. `main.py` captures network packets
+1. main.py captures network packets
 2. Firewall rules are applied
 3. Events are logged into JSON format
 4. Dashboard reads logs and displays them in real-time
